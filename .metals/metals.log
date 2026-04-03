@@ -1,0 +1,292 @@
+2025.10.29 20:04:16 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2025.10.29 20:04:17 INFO  no build target found for C:\flight-delay-analysis\project\plugins.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.29 20:04:17 ERROR Unexpected error initializing server: 
+java.nio.file.InvalidPathException: Illegal char <"> at index 0: "C:\spark\bin
+	at sun.nio.fs.WindowsPathParser.normalize(WindowsPathParser.java:182)
+	at sun.nio.fs.WindowsPathParser.parse(WindowsPathParser.java:153)
+	at sun.nio.fs.WindowsPathParser.parse(WindowsPathParser.java:77)
+	at sun.nio.fs.WindowsPath.parse(WindowsPath.java:92)
+	at sun.nio.fs.WindowsFileSystem.getPath(WindowsFileSystem.java:232)
+	at java.nio.file.Path.of(Path.java:147)
+	at java.nio.file.Paths.get(Paths.java:69)
+	at scala.meta.internal.metals.Embedded$.$anonfun$findInPath$4(Embedded.scala:606)
+	at scala.collection.Iterator$$anon$9.next(Iterator.scala:594)
+	at scala.collection.Iterator$$anon$6.hasNext(Iterator.scala:488)
+	at scala.collection.Iterator$$anon$9.hasNext(Iterator.scala:593)
+	at scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:610)
+	at scala.collection.immutable.Stream$.fromIterator(Stream.scala:469)
+	at scala.collection.immutable.Stream$.from(Stream.scala:457)
+	at scala.collection.immutable.Stream$.from(Stream.scala:357)
+	at scala.collection.IterableFactory$ToFactory.fromSpecific(Factory.scala:274)
+	at scala.collection.IterableOnceOps.to(IterableOnce.scala:1460)
+	at scala.collection.IterableOnceOps.to$(IterableOnce.scala:1460)
+	at scala.collection.AbstractIterator.to(Iterator.scala:1313)
+	at scala.collection.IterableOnceOps.toStream(IterableOnce.scala:1505)
+	at scala.collection.IterableOnceOps.toStream$(IterableOnce.scala:1505)
+	at scala.collection.AbstractIterator.toStream(Iterator.scala:1313)
+	at scala.meta.internal.metals.Embedded$.findInPath(Embedded.scala:609)
+	at scala.meta.internal.metals.scalacli.ScalaCli$.$anonfun$localScalaCli$4(ScalaCli.scala:366)
+	at scala.Option.orElse(Option.scala:477)
+	at scala.meta.internal.metals.scalacli.ScalaCli$.localScalaCli(ScalaCli.scala:368)
+	at scala.meta.internal.metals.scalacli.ScalaCliServers.localScalaCli$lzycompute(ScalaCliServers.scala:62)
+	at scala.meta.internal.metals.scalacli.ScalaCliServers.localScalaCli(ScalaCliServers.scala:61)
+	at scala.meta.internal.metals.scalacli.ScalaCliServers.setupIDE(ScalaCliServers.scala:67)
+	at scala.meta.internal.metals.ProjectMetalsLspService.maybeSetupScalaCli(ProjectMetalsLspService.scala:348)
+	at scala.meta.internal.metals.ProjectMetalsLspService.$anonfun$onInitialized$1(ProjectMetalsLspService.scala:359)
+	at scala.meta.internal.metals.ConnectionProvider.withWillGenerateBspConfig(ConnectionProvider.scala:78)
+	at scala.meta.internal.metals.ProjectMetalsLspService.onInitialized(ProjectMetalsLspService.scala:359)
+	at scala.meta.internal.metals.MetalsLspService.$anonfun$initialized$1(MetalsLspService.scala:683)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:503)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.lang.Thread.run(Thread.java:840)
+
+2025.10.29 20:04:18 WARN  Could not find semantic tokens for: file:///C:/flight-delay-analysis/project/plugins.sbt
+2025.10.29 20:05:06 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.29 20:05:06 WARN  Could not find semantic tokens for: file:///C:/flight-delay-analysis/src/main/scala/FlightDelayAnalysis.scala
+2025.10.29 20:05:24 INFO  no build target found for C:\flight-delay-analysis\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.29 20:05:24 WARN  Could not find semantic tokens for: file:///C:/flight-delay-analysis/build.sbt
+Oct 29, 2025 8:05:31 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2025.10.29 20:05:50 WARN  no build target for: C:\flight-delay-analysis\build.sbt
+2025.10.29 20:05:50 INFO  no build target found for C:\flight-delay-analysis\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.29 20:05:50 WARN  Could not find semantic tokens for: file:///C:/flight-delay-analysis/build.sbt
+2025.10.29 20:05:52 INFO  no build target found for C:\flight-delay-analysis\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.29 20:05:52 WARN  no build target for: C:\flight-delay-analysis\build.sbt
+2025.10.29 20:05:52 INFO  no build target found for C:\flight-delay-analysis\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.29 20:05:52 INFO  no build target found for C:\flight-delay-analysis\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.29 20:05:52 INFO  no build target found for C:\flight-delay-analysis\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.29 20:06:09 WARN  no build target for: C:\flight-delay-analysis\project\plugins.sbt
+2025.10.29 20:06:09 INFO  no build target found for C:\flight-delay-analysis\project\plugins.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.29 20:06:09 WARN  Could not find semantic tokens for: file:///C:/flight-delay-analysis/project/plugins.sbt
+2025.10.29 20:06:11 INFO  no build target found for C:\flight-delay-analysis\project\plugins.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.29 20:06:11 INFO  no build target found for C:\flight-delay-analysis\project\plugins.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.29 20:06:11 WARN  no build target for: C:\flight-delay-analysis\project\plugins.sbt
+2025.10.29 20:06:11 INFO  no build target found for C:\flight-delay-analysis\project\plugins.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.29 20:06:11 WARN  Could not find semantic tokens for: file:///C:/flight-delay-analysis/project/plugins.sbt
+2025.10.29 20:06:11 INFO  no build target found for C:\flight-delay-analysis\project\plugins.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.29 20:06:21 WARN  no build target for: C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala
+2025.10.29 20:06:21 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.29 20:06:21 WARN  Could not find semantic tokens for: file:///C:/flight-delay-analysis/src/main/scala/FlightDelayAnalysis.scala
+2025.10.29 20:06:23 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.29 20:06:23 WARN  no build target for: C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala
+2025.10.29 20:06:23 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.29 20:06:23 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.29 20:06:23 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.29 20:09:54 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.29 20:09:59 WARN  no build target for: C:\flight-delay-analysis\build.sbt
+2025.10.29 20:09:59 INFO  no build target found for C:\flight-delay-analysis\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.29 20:09:59 INFO  no build target found for C:\flight-delay-analysis\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.29 20:09:59 INFO  no build target found for C:\flight-delay-analysis\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.29 20:10:05 INFO  no build target found for C:\flight-delay-analysis\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.29 20:10:05 INFO  no build target found for C:\flight-delay-analysis\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.29 20:10:06 INFO  no build target found for C:\flight-delay-analysis\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.29 20:10:06 WARN  no build target for: C:\flight-delay-analysis\build.sbt
+2025.10.29 20:10:06 INFO  no build target found for C:\flight-delay-analysis\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.29 20:10:05 INFO  no build target found for C:\flight-delay-analysis\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.29 20:15:05 INFO  no build target found for C:\flight-delay-analysis\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.29 20:15:05 INFO  no build target found for C:\flight-delay-analysis\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.29 20:15:06 INFO  no build target found for C:\flight-delay-analysis\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.29 20:15:06 INFO  no build target found for C:\flight-delay-analysis\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.29 20:15:07 INFO  no build target found for C:\flight-delay-analysis\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.29 20:15:07 WARN  no build target for: C:\flight-delay-analysis\build.sbt
+2025.10.29 20:15:07 INFO  no build target found for C:\flight-delay-analysis\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.29 20:15:07 INFO  no build target found for C:\flight-delay-analysis\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.29 20:15:17 INFO  no build target found for C:\flight-delay-analysis\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.29 21:52:24 INFO  Shutting down server
+2025.10.29 21:52:24 INFO  shutting down Metals
+2025.10.29 21:52:24 INFO  Exiting server
+2025.10.31 09:04:51 INFO  Started: Metals version 1.6.3 in folders 'C:\flight-delay-analysis' for client Visual Studio Code 1.105.1.
+2025.10.31 09:04:52 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2025.10.31 09:04:53 INFO  restarted 0 presentation compilers
+2025.10.31 09:44:32 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.31 09:44:35 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+Oct 31, 2025 9:44:35 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1
+2025.10.31 09:44:35 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+Oct 31, 2025 9:44:35 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 4
+Oct 31, 2025 9:44:35 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6
+2025.10.31 09:44:35 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.31 09:44:36 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.31 09:44:36 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.31 09:44:37 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.31 09:44:37 WARN  no build target for: C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala
+2025.10.31 09:44:37 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.31 09:44:37 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.31 09:44:38 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.31 09:44:38 WARN  Could not find semantic tokens for: file:///C:/flight-delay-analysis/src/main/scala/FlightDelayAnalysis.scala
+2025.10.31 09:44:41 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.31 09:44:42 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.31 09:44:42 WARN  no build target for: C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala
+2025.10.31 09:44:42 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.31 09:44:42 WARN  Could not find semantic tokens for: file:///C:/flight-delay-analysis/src/main/scala/FlightDelayAnalysis.scala
+2025.10.31 09:44:41 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.31 09:44:42 WARN  no build target for: C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala
+2025.10.31 09:44:42 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.31 09:44:42 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.31 09:44:42 WARN  Could not find semantic tokens for: file:///C:/flight-delay-analysis/src/main/scala/FlightDelayAnalysis.scala
+2025.10.31 09:44:43 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.31 09:44:42 WARN  no build target for: C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala
+2025.10.31 09:44:43 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.31 09:44:43 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.31 09:44:43 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.31 10:27:33 WARN  no build target for: C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala
+2025.10.31 10:27:33 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.31 10:27:33 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+Oct 31, 2025 10:27:33 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 66
+2025.10.31 10:27:33 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.31 10:27:33 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.10.31 10:27:40 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.01 12:06:06 INFO  Shutting down server
+2025.11.01 12:06:06 INFO  shutting down Metals
+2025.11.01 12:06:06 INFO  Exiting server
+2025.11.01 12:38:55 INFO  Started: Metals version 1.6.3 in folders 'C:\flight-delay-analysis' for client Visual Studio Code 1.105.1.
+2025.11.01 12:38:56 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2025.11.01 12:38:57 INFO  restarted 0 presentation compilers
+2025.11.01 12:42:02 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.01 12:42:04 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+Nov 01, 2025 12:42:04 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1
+2025.11.01 12:42:04 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.01 12:42:14 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.01 12:42:14 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.01 12:42:14 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.01 12:42:15 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.01 12:42:20 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.01 12:42:45 INFO  no build target found for C:\flight-delay-analysis\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.01 12:42:45 INFO  no build target found for C:\flight-delay-analysis\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.01 12:42:45 INFO  no build target found for C:\flight-delay-analysis\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.01 12:42:50 INFO  no build target found for C:\flight-delay-analysis\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.01 12:42:54 INFO  no build target found for C:\flight-delay-analysis\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.01 12:42:54 INFO  no build target found for C:\flight-delay-analysis\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.01 12:42:54 INFO  no build target found for C:\flight-delay-analysis\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.01 12:42:56 INFO  no build target found for C:\flight-delay-analysis\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.01 12:42:57 INFO  no build target found for C:\flight-delay-analysis\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.01 12:42:59 INFO  no build target found for C:\flight-delay-analysis\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.01 12:43:58 INFO  Shutting down server
+2025.11.01 12:43:58 INFO  shutting down Metals
+2025.11.01 12:43:58 INFO  Exiting server
+2025.11.01 12:43:58 ERROR Unexpected error initializing server: 
+org.eclipse.lsp4j.jsonrpc.ResponseErrorException: Request window/showMessageRequest failed with message: Canceled
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleResponse(RemoteEndpoint.java:220)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:204)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:185)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:114)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.lang.Thread.run(Thread.java:840)
+
+2025.11.01 23:43:53 INFO  Started: Metals version 1.6.3 in folders 'C:\flight-delay-analysis' for client Visual Studio Code 1.105.1.
+2025.11.01 23:43:53 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2025.11.01 23:43:54 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+Nov 01, 2025 11:43:55 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2
+2025.11.01 23:43:55 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.01 23:43:55 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.01 23:43:55 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.01 23:43:55 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.01 23:43:56 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.01 23:44:00 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.01 23:44:00 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.01 23:44:38 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.02 00:36:32 INFO  Shutting down server
+2025.11.02 00:36:32 INFO  shutting down Metals
+2025.11.02 00:36:32 INFO  Exiting server
+2025.11.06 16:00:13 INFO  Started: Metals version 1.6.3 in folders 'C:\flight-delay-analysis' for client Visual Studio Code 1.105.1.
+2025.11.06 16:00:14 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2025.11.06 16:00:14 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.06 16:00:16 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.06 16:00:16 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.06 16:00:16 INFO  Shutting down server
+2025.11.06 16:00:16 INFO  shutting down Metals
+2025.11.06 16:00:16 INFO  Exiting server
+2025.11.06 17:50:31 INFO  Started: Metals version 1.6.3 in folders 'C:\flight-delay-analysis' for client Visual Studio Code 1.105.1.
+2025.11.06 17:50:34 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2025.11.06 17:50:34 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.06 17:50:37 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.11.06 17:50:39 INFO  restarted 1 presentation compiler
+2025.11.06 17:52:16 INFO  Shutting down server
+2025.11.06 17:52:16 INFO  shutting down Metals
+2025.11.06 17:52:16 INFO  Exiting server
+2025.11.07 12:58:14 INFO  Started: Metals version 1.6.3 in folders 'C:\flight-delay-analysis' for client Visual Studio Code 1.105.1.
+2025.11.07 12:58:15 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2025.11.07 12:58:15 INFO  no build target found for C:\flight-delay-analysis\src\main\scala\FlightDelayAnalysis.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.04.03 12:22:53 INFO  Started: Metals version 1.6.6 in folders 'D:\flight-delay-analysis' for client Visual Studio Code 1.113.0.
+2026.04.03 12:22:53 INFO  Memory monitor started
+2026.04.03 12:22:58 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.04.03 12:23:01 INFO  Started: Metals version 1.6.6 in folders 'D:\flight-delay-analysis' for client Visual Studio Code 1.113.0.
+2026.04.03 12:23:01 INFO  Memory monitor started
+2026.04.03 12:23:20 INFO  Started: Metals version 1.6.6 in folders 'D:\flight-delay-analysis' for client Visual Studio Code 1.113.0.
+2026.04.03 12:23:20 INFO  Memory monitor started
+2026.04.03 12:23:21 INFO  restarted 0 presentation compilers
+Apr 03, 2026 12:23:24 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.04.03 12:23:25 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.04.03 12:23:29 INFO  Started: Metals version 1.6.6 in folders 'D:\flight-delay-analysis' for client Visual Studio Code 1.113.0.
+2026.04.03 12:23:29 INFO  Memory monitor started
+2026.04.03 12:23:30 INFO  restarted 0 presentation compilers
+2026.04.03 12:23:34 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.04.03 12:23:37 INFO  Started: Metals version 1.6.6 in folders 'D:\flight-delay-analysis' for client Visual Studio Code 1.113.0.
+2026.04.03 12:23:37 INFO  Memory monitor started
+2026.04.03 12:23:41 ERROR org.h2.jdbc.JdbcSQLNonTransientConnectionException: Out of memory. [90108-240]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:690)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+	at org.h2.message.DbException.get(DbException.java:212)
+	at org.h2.message.DbException.convert(DbException.java:401)
+	at org.h2.engine.Database.<init>(Database.java:407)
+	at org.h2.engine.Engine.openSession(Engine.java:92)
+	at org.h2.engine.Engine.openSession(Engine.java:222)
+	at org.h2.engine.Engine.createSession(Engine.java:201)
+	at org.h2.engine.SessionRemote.connectEmbeddedOrServer(SessionRemote.java:350)
+	at org.h2.jdbc.JdbcConnection.<init>(JdbcConnection.java:124)
+	at org.h2.Driver.connect(Driver.java:59)
+	at java.sql.DriverManager.getConnection(DriverManager.java:681)
+	at java.sql.DriverManager.getConnection(DriverManager.java:229)
+	at scala.meta.internal.metals.H2ConnectionProvider.upgradeIfNeeded(H2ConnectionProvider.scala:132)
+	at scala.meta.internal.metals.H2ConnectionProvider.persistentConnection(H2ConnectionProvider.scala:108)
+	at scala.meta.internal.metals.H2ConnectionProvider.tryAutoServer(H2ConnectionProvider.scala:62)
+	at scala.meta.internal.metals.H2ConnectionProvider.connect(H2ConnectionProvider.scala:44)
+	at scala.meta.internal.metals.H2ConnectionProvider.connection(H2ConnectionProvider.scala:34)
+	at scala.meta.internal.metals.Tables.$anonfun$fingerprints$1(Tables.scala:33)
+	at scala.meta.internal.metals.Fingerprints.load(Fingerprints.scala:52)
+	at scala.meta.internal.metals.MetalsLspService.$anonfun$loadFingerPrints$1(MetalsLspService.scala:642)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at scala.concurrent.Future$.$anonfun$apply$1(Future.scala:691)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:500)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.lang.Thread.run(Thread.java:840)
+Caused by: java.lang.OutOfMemoryError
+	at org.h2.engine.Database.<init>(Database.java:392)
+	at org.h2.engine.Engine.openSession(Engine.java:92)
+	at org.h2.engine.Engine.openSession(Engine.java:222)
+	at org.h2.engine.Engine.createSession(Engine.java:201)
+	at org.h2.engine.SessionRemote.connectEmbeddedOrServer(SessionRemote.java:350)
+	at org.h2.jdbc.JdbcConnection.<init>(JdbcConnection.java:124)
+	at org.h2.Driver.connect(Driver.java:59)
+	at java.sql.DriverManager.getConnection(DriverManager.java:681)
+	at java.sql.DriverManager.getConnection(DriverManager.java:229)
+	at scala.meta.internal.metals.H2ConnectionProvider.upgradeIfNeeded(H2ConnectionProvider.scala:132)
+	at scala.meta.internal.metals.H2ConnectionProvider.persistentConnection(H2ConnectionProvider.scala:108)
+	at scala.meta.internal.metals.H2ConnectionProvider.tryAutoServer(H2ConnectionProvider.scala:62)
+	at scala.meta.internal.metals.H2ConnectionProvider.connect(H2ConnectionProvider.scala:44)
+	at scala.meta.internal.metals.H2ConnectionProvider.connection(H2ConnectionProvider.scala:34)
+	at scala.meta.internal.metals.Tables.$anonfun$fingerprints$1(Tables.scala:33)
+	at scala.meta.internal.metals.Fingerprints.load(Fingerprints.scala:52)
+	at scala.meta.internal.metals.MetalsLspService.$anonfun$loadFingerPrints$1(MetalsLspService.scala:642)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at scala.concurrent.Future$.$anonfun$apply$1(Future.scala:691)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:500)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.lang.Thread.run(Thread.java:840)
+
+2026.04.03 12:23:41 INFO  Shutting down server
+2026.04.03 12:23:41 INFO  Memory monitor stopped
+2026.04.03 12:23:41 INFO  shutting down Metals
